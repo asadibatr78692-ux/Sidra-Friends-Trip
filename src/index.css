@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-forest-950: #06150e;
+  --color-forest-900: #0b2419;
+  --color-forest-800: #113827;
+  --color-forest-700: #195138;
+  --color-gold-500: #d9a426;
+  --color-gold-400: #ebb93f;
+  --color-ivory-50: #f7f3e8;
+  --color-ivory-200: #dfd8c4;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #06150e;
+    color: #f7f3e8;
+    overscroll-behavior: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom thin scrollbars inside modals & chat */
+.expedition-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.expedition-scroll::-webkit-scrollbar-track {
+  background: rgba(11, 36, 25, 0.35);
+}
+.expedition-scroll::-webkit-scrollbar-thumb {
+  background: rgba(217, 164, 38, 0.45);
+  border-radius: 3px;
+}
+.expedition-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(235, 185, 63, 0.7);
+}

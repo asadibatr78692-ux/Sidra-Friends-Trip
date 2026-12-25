@@ -1,0 +1,6 @@
+{
+  "name": "Darul Huda – Wayanad Explorer",
+  "description": "A realistic 3D multiplayer virtual class trip from Darul Huda Islamic University by tourist bus to Edakkal Caves, Kuruva Islands, and Chembra Peak in Wayanad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
